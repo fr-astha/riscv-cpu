@@ -18,10 +18,9 @@ A 32-bit RISC-V processor implementing the **RV32I base integer instruction set*
 10. [Running Programs](#running-programs)
 11. [Verification](#verification)
 12. [Results](#results)
-13. [FPGA Implementation](#fpga-implementation)
-14. [Challenges and Learnings](#challenges-and-learnings)
-15. [Future Work](#future-work)
-16. [References](#references)
+13. [Challenges and Learnings](#challenges-and-learnings)
+14. [Future Work](#future-work)
+15. [References](#references)
 
 ---
 
